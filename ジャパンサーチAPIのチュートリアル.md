@@ -17,9 +17,7 @@ https://jpsearch.go.jp/rdf/sparql/easy/?query=SELECT+DISTINCT+*+WHERE+%7B%0D%0A%
 - [Google Colab](https://colab.research.google.com/github/nakamura196/ndl_ocr/blob/main/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%81%E5%88%A9%E6%B4%BB%E7%94%A8%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9E%E3%81%8B%E3%82%89%E3%82%B5%E3%83%A0%E3%83%8D%E3%82%A4%E3%83%AB%E7%94%BB%E5%83%8F%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AEURL%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B.ipynb)
 
 
-# 中級編
-
-# 上級編
+# 中級編（主にGoogle Colabによる実行）
 
 - [ジャパンサーチのRDFストアを対象したSPARQLチュートリアル](https://colab.research.google.com/github/nakamura196/ndl_ocr/blob/main/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%81%E3%81%AERDF%E3%82%B9%E3%83%88%E3%82%A2%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%97%E3%81%9FSPARQL%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB.ipynb)
 
@@ -28,6 +26,13 @@ https://jpsearch.go.jp/rdf/sparql/easy/?query=SELECT+DISTINCT+*+WHERE+%7B%0D%0A%
   - [デモ動画](https://user-images.githubusercontent.com/5351691/169182132-f5e34040-19fa-47de-8cd7-2e2aec219529.mp4)
 
 - [日英対訳データを作成する](https://colab.research.google.com/github/nakamura196/ndl_ocr/blob/main/%E6%97%A5%E8%8B%B1%E5%AF%BE%E8%A8%B3%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B.ipynb)
+
+# 上級編（ウェブアプリケーション）
+
+- [Gallery · nakamura196/jpsearch Wiki](https://github.com/nakamura196/jpsearch/wiki/Gallery)
+
+- [JPS自動ギャラリー](https://nakamura196.github.io/jpsearch2/)
+  - ジャパンサーチ利活用スキーマを用いたギャラリーの自動生成の試み
 
 # その他
 - [Snorqlのカスタマイズ方法](https://github.com/nakamura196/ndl_ocr/wiki/Snorql%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA%E6%96%B9%E6%B3%95)
